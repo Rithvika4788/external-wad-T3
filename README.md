@@ -27,5 +27,5 @@ STUDENT API CRUD OPERATIONS
 9. Deleting an existing Student by ID
 <img width="1295" height="802" alt="delete-student" src="https://github.com/user-attachments/assets/714fa981-6177-4abd-90c2-20bdf8e1d3fa" />
 
-10. Displaying all the Students after Deletion
+10. Deleting INVALID Student (non-existing)
 <img width="1290" height="805" alt="displayafterdelete" src="https://github.com/user-attachments/assets/6f037b45-454c-451e-af8b-e33210cf21f3" />
